@@ -6,3 +6,4 @@ Hi
 
 New line
 New line2
+Next Line
